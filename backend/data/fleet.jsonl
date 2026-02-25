@@ -1,0 +1,13 @@
+{"zone": "Mumbai", "assets": [{"id": "Mum-AMB-860", "type": "Ambulance", "lat": 19.098753512367573, "lon": 72.87603129234998, "status": "Patrol"}]}
+{"zone": "Delhi", "assets": [{"id": "Del-AMB-489", "type": "Grid Repair", "lat": 28.687779528231168, "lon": 77.05932187418759, "status": "Patrol"}]}
+{"zone": "Bangalore", "assets": [{"id": "Ban-AMB-536", "type": "Grid Repair", "lat": 13.013511563598229, "lon": 77.56421776881226, "status": "Patrol"}]}
+{"zone": "Chennai", "assets": [{"id": "Che-ENG-690", "type": "Ambulance", "lat": 13.039152951419926, "lon": 80.24366875422935, "status": "Patrol"}]}
+{"zone": "Mumbai", "assets": [{"id": "Mum-AMB-126", "type": "Grid Repair", "lat": 19.04384842653053, "lon": 72.86770705868969, "status": "Patrol"}]}
+{"zone": "Delhi", "assets": [{"id": "Del-ENG-704", "type": "Grid Repair", "lat": 28.686966861322194, "lon": 77.05767197048272, "status": "Patrol"}]}
+{"zone": "Bangalore", "assets": [{"id": "Ban-AMB-666", "type": "Ambulance", "lat": 12.954859152014611, "lon": 77.61543926003081, "status": "Patrol"}]}
+{"zone": "Chennai", "assets": [{"id": "Che-AMB-182", "type": "Ambulance", "lat": 13.096604511089184, "lon": 80.27783322141296, "status": "Patrol"}]}
+{"zone": "Mumbai", "assets": [{"id": "Mum-ENG-714", "type": "Grid Repair", "lat": 19.031897446844194, "lon": 72.83396504886318, "status": "Patrol"}]}
+{"zone": "Delhi", "assets": [{"id": "Del-AMB-953", "type": "Grid Repair", "lat": 28.70150919406464, "lon": 77.06115104217473, "status": "Patrol"}]}
+{"zone": "Bangalore", "assets": [{"id": "Ban-AMB-535", "type": "Grid Repair", "lat": 13.015720409394481, "lon": 77.61306379809068, "status": "Patrol"}]}
+{"zone": "Chennai", "assets": [{"id": "Che-AMB-957", "type": "Ambulance", "lat": 13.091385520480314, "lon": 80.26042651114969, "status": "Patrol"}]}
+{"zone": "Mumbai", "assets": [{"id": "Mum-ENG-639", "type": "Ambulance", "lat": 19.090076637132043, "lon": 72.85045816100185, "status": "Deployed"}, {"id": "Mum-AMB-608", "type": "Ambulance", "lat": 19.069970342524517, "lon": 72.88918172105183, "status": "Deployed"}, {"id": "Mum-AMB-514", "type": "Ambulance", "lat": 19.06422400208537, "lon": 72.8332431675618, "status": "Deployed"}]}

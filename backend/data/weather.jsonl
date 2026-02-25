@@ -1,0 +1,5 @@
+{"zone": "Mumbai", "temperature_c": 32, "condition": "Clear"}
+{"zone": "Delhi", "temperature_c": 25, "condition": "Clear"}
+{"zone": "Bangalore", "temperature_c": 30, "condition": "Clear"}
+{"zone": "Chennai", "temperature_c": 25, "condition": "Clear"}
+{"zone": "Mumbai", "temperature_c": 41, "condition": "Extreme Heat"}

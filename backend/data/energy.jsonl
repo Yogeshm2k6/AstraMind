@@ -1,0 +1,5 @@
+{"zone": "Mumbai", "load_mw": 849, "status": "Normal"}
+{"zone": "Delhi", "load_mw": 403, "status": "Normal"}
+{"zone": "Bangalore", "load_mw": 514, "status": "Normal"}
+{"zone": "Chennai", "load_mw": 457, "status": "Normal"}
+{"zone": "Mumbai", "load_mw": 1258, "status": "Critical"}
